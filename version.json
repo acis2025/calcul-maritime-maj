@@ -2,7 +2,7 @@
   "version": "1.0.11",
   "zip": "https://raw.githubusercontent.com/acis2025/calcul-maritime-maj/main/web/CalculMaritime-web-1.0.11.zip",
   "sha256": "1c065bc7ad3adc064a17d519022f602b841da2eba50c0db3d0ab4bbff159a9f2",
-  "notes": "Mode essai et blocage des codes suspendus",
-  "date": "2026-12-18T09:28:25.089Z",
-  "sig": "3NMUp96PJEp1sHENI0GQJAPxiJxmFB8PMe-l2Tu-dYSW1ad2aD7NDjGQz0RViIH7aNvc9aOg0K9e3U_dgrO2Cw"
+  "notes": "Mode essai (code e:1, bannière, PDF « VERSION D'ESSAI ») et bouton ⛔ Bloquer : liste signée des codes suspendus lue en ligne par l'application",
+  "date": "2026-12-18T09:38:08.692Z",
+  "sig": "aJLHVKTPNqTWSmZEtdF4Ofxq-30Z1mTQaHT4hsFPhfQSua3NNXl6wm0t_qvNyKjp0nYw6_w6aEVJrYopplJg5g"
 }
