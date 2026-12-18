@@ -1,8 +1,8 @@
 {
-  "version": "1.0.10",
-  "zip": "https://raw.githubusercontent.com/acis2025/calcul-maritime-maj/main/web/CalculMaritime-web-1.0.10.zip",
-  "sha256": "26377b90ec636af3c97738735c5b8427fcf677fff725e3a3bd0330d92a2fad51",
-  "notes": "CI : publication automatique et signée des mises à jour en ligne (dépôt public calcul-maritime-maj)",
-  "date": "2026-12-18T08:30:06.096Z",
-  "sig": "Uqg38u2Dmouan92GirGIwklbR9VRx4jAl_JDb8Tv_wZGzj0oFzUxo8zIZNEySuVQA6pZVTcZREZwwIpaCq1P_A"
+  "version": "1.0.11",
+  "zip": "https://raw.githubusercontent.com/acis2025/calcul-maritime-maj/main/web/CalculMaritime-web-1.0.11.zip",
+  "sha256": "1c065bc7ad3adc064a17d519022f602b841da2eba50c0db3d0ab4bbff159a9f2",
+  "notes": "Mode essai et blocage des codes suspendus",
+  "date": "2026-12-18T09:28:25.089Z",
+  "sig": "3NMUp96PJEp1sHENI0GQJAPxiJxmFB8PMe-l2Tu-dYSW1ad2aD7NDjGQz0RViIH7aNvc9aOg0K9e3U_dgrO2Cw"
 }
