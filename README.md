@@ -9,3 +9,8 @@ Il contient uniquement les versions compilées de l'application, signées avec l
 L'application vérifie la signature et l'empreinte avant d'installer une mise à jour.
 
 © 2026 A.C.I.S Marine — Tous droits réservés.
+
+## bloques.json — codes suspendus
+Écrit par le bouton « ⛔ Bloquer » du programme ACIS Licences. Contient seulement des **empreintes**
+(ni code, ni nom, ni téléphone) et une **signature** A.C.I.S : l'application Calcul Maritime refuse une liste
+modifiée à la main ou plus ancienne que la dernière qu'elle a vue.
