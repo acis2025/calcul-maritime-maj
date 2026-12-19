@@ -1,8 +1,8 @@
 {
-  "version": "1.0.13",
-  "zip": "https://raw.githubusercontent.com/acis2025/calcul-maritime-maj/main/web/CalculMaritime-web-1.0.13.zip",
-  "sha256": "24fe8b0d03a5665960468f44f8bbf385eff0568dc66ba3c3d3c4043288049b77",
-  "notes": "Liste de l'équipage : affectation d'un marin par son nom à n'importe quel bateau de la flotte",
-  "date": "2026-12-19T16:48:47.660Z",
-  "sig": "G0sNo2Dgd1l7T8ZKaH1SG7MHvcr3hqQSK3GkjHRZ8hg1sPoDbyth1qS6a7QsyZe5cFKJiYwCAJsJrQeaBBBdJw"
+  "version": "1.0.14",
+  "zip": "https://raw.githubusercontent.com/acis2025/calcul-maritime-maj/main/web/CalculMaritime-web-1.0.14.zip",
+  "sha256": "3c7cd4b0e1d4aadbddcc521824da1dcbba773d2fe11623cfc7df549d87fc67ce",
+  "notes": "Nouveau module « Chalutier – gestion complète (caisses) » : commissionnaires, dépenses communes/armateur payées par caisse, stock, avances marins, 3 caisses, reste à payer, frais CNSS, feuilles imprim",
+  "date": "2026-12-19T17:10:29.211Z",
+  "sig": "RX90HalB--HOCWBxvzFmwj3PmCzYipzyAvVfQYe95OdpWEMlyw0DhmQbCzE4K-ItZJPmYK_TnZurr17kcxCv5A"
 }
