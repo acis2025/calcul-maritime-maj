@@ -1,8 +1,8 @@
 {
-  "version": "1.0.12",
-  "zip": "https://raw.githubusercontent.com/acis2025/calcul-maritime-maj/main/web/CalculMaritime-web-1.0.12.zip",
-  "sha256": "0c1a710d15be6a486ceb467ca8113da4ae345225f7e3b7b736e5b5d214a77ab5",
-  "notes": "Flotte (plusieurs bateaux), liste générale de l'équipage avec recherche, parts par sortie, période clôturée modifiable, nouvelles fonctions (Chef armement, Mastroumou, Damangi, Marin, Gardien)",
-  "date": "2026-12-19T16:45:57.357Z",
-  "sig": "2H5TiY-dp3mMkaM2MgcQF9Y_rGzAZnvpblyyjz8dfnlLspdso5sFvulzMxeOoWo79BFaAsT-DfmI-ROxyXflSw"
+  "version": "1.0.13",
+  "zip": "https://raw.githubusercontent.com/acis2025/calcul-maritime-maj/main/web/CalculMaritime-web-1.0.13.zip",
+  "sha256": "24fe8b0d03a5665960468f44f8bbf385eff0568dc66ba3c3d3c4043288049b77",
+  "notes": "Liste de l'équipage : affectation d'un marin par son nom à n'importe quel bateau de la flotte",
+  "date": "2026-12-19T16:48:47.660Z",
+  "sig": "G0sNo2Dgd1l7T8ZKaH1SG7MHvcr3hqQSK3GkjHRZ8hg1sPoDbyth1qS6a7QsyZe5cFKJiYwCAJsJrQeaBBBdJw"
 }
