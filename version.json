@@ -1,8 +1,8 @@
 {
-  "version": "1.0.11",
-  "zip": "https://raw.githubusercontent.com/acis2025/calcul-maritime-maj/main/web/CalculMaritime-web-1.0.11.zip",
-  "sha256": "1c065bc7ad3adc064a17d519022f602b841da2eba50c0db3d0ab4bbff159a9f2",
-  "notes": "Mode essai (code e:1, bannière, PDF « VERSION D'ESSAI ») et bouton ⛔ Bloquer : liste signée des codes suspendus lue en ligne par l'application",
-  "date": "2026-12-18T09:38:08.692Z",
-  "sig": "aJLHVKTPNqTWSmZEtdF4Ofxq-30Z1mTQaHT4hsFPhfQSua3NNXl6wm0t_qvNyKjp0nYw6_w6aEVJrYopplJg5g"
+  "version": "1.0.12",
+  "zip": "https://raw.githubusercontent.com/acis2025/calcul-maritime-maj/main/web/CalculMaritime-web-1.0.12.zip",
+  "sha256": "0c1a710d15be6a486ceb467ca8113da4ae345225f7e3b7b736e5b5d214a77ab5",
+  "notes": "Flotte (plusieurs bateaux), liste générale de l'équipage avec recherche, parts par sortie, période clôturée modifiable, nouvelles fonctions (Chef armement, Mastroumou, Damangi, Marin, Gardien)",
+  "date": "2026-12-19T16:45:57.357Z",
+  "sig": "2H5TiY-dp3mMkaM2MgcQF9Y_rGzAZnvpblyyjz8dfnlLspdso5sFvulzMxeOoWo79BFaAsT-DfmI-ROxyXflSw"
 }
