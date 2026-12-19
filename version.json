@@ -1,8 +1,8 @@
 {
-  "version": "1.0.14",
-  "zip": "https://raw.githubusercontent.com/acis2025/calcul-maritime-maj/main/web/CalculMaritime-web-1.0.14.zip",
-  "sha256": "3c7cd4b0e1d4aadbddcc521824da1dcbba773d2fe11623cfc7df549d87fc67ce",
-  "notes": "Nouveau module « Chalutier – gestion complète (caisses) » : commissionnaires, dépenses communes/armateur payées par caisse, stock, avances marins, 3 caisses, reste à payer, frais CNSS, feuilles imprim",
-  "date": "2026-12-19T17:10:29.211Z",
-  "sig": "RX90HalB--HOCWBxvzFmwj3PmCzYipzyAvVfQYe95OdpWEMlyw0DhmQbCzE4K-ItZJPmYK_TnZurr17kcxCv5A"
+  "version": "1.0.15",
+  "zip": "https://raw.githubusercontent.com/acis2025/calcul-maritime-maj/main/web/CalculMaritime-web-1.0.15.zip",
+  "sha256": "a31ea6c42708a668388099a2fa1ac934ab1a51ba25b591327a99ac2261e957d1",
+  "notes": "Caisses : transferts d'argent entre caisses (sortie d'une caisse, entrée dans l'autre), visibles dans chaque caisse et dans le PDF",
+  "date": "2026-12-19T17:18:45.218Z",
+  "sig": "wG9oaROS4miq2LZdw27v0zGdbBMnTtGlyakY2B0eyER6jRmwcqEFh7koTa7rfq03JX0LWvJ9v1GkZ4mW0Xy6hw"
 }
